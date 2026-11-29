@@ -1,0 +1,1 @@
+Uses the supplied train/validation/test partitions after the notebook's training-side near-duplicate removal. It does not create a patient-independent split. Interpret metrics as image-level performance on the supplied test set.

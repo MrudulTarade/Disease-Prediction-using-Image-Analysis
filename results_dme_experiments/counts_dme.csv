@@ -1,0 +1,5 @@
+class,train,val,test
+cnv,33564,3641,250
+dme,10191,1157,250
+drusen,7712,904,250
+normal,23669,2646,250
