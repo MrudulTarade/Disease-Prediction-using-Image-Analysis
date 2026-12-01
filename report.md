@@ -52,7 +52,7 @@ The system demonstrates a promising ability to detect urgent cases, with sensiti
 
 - **The floor:** always say 'cnv' -> 25.0% of the test images right, and 100% of the 'cnv' images found.
 - **Classical baseline:** 
-    - baseline (color,brightness feature + random forest): accuracy 59.5%, cnv found 96.8%
+    - baseline (color,brightness feature + random forest): accuracy 58.9%, cnv found 96.8%
     - baseline (color,brightness feature + random forest): accuracy 58.9%, dme found 20.4%
 
 - **Deep-learning model:** An ImageNet-pretrained ResNet-18 architecture was used for two-dimensional OCT image classification. The pretrained backbone was frozen to retain learned visual features, while a binary classification head was trained separately for CNV and DME detection. Binary cross-entropy with logits was used as the loss function, with class weighting investigated to address class imbalance. Dice loss was not considered because the task involves image classification rather than segmentation.
@@ -124,6 +124,7 @@ The notebook prints an approximate runtime of three minutes on a Colab T4 GPU; a
 
 ## Final Combined Prediction model 
 | Disease | configuration | mean_val_auroc | seed | seed_val_auroc | threshold |
+|---|---|---|---|---|---|
 | cnv | resnet18_geometry | 0.9693949346372909 | 2 | 0.9695617161838648 | 0.5120362043380737 |
 | dme | resnet18_geometry | 0.9402115652344168 | 2 | 0.9405670946360852 | 0.1433979719877243 |
 
